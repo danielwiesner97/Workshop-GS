@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Workshop-Verteilung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Workshop-Verteilung</h1>
+
+<div class="form">
+    <input id="name" placeholder="Name des Kindes">
+    <input id="klasse" placeholder="Klasse">
+    <select id="w1"></select>
+    <select id="w2"></select>
+    <select id="w3"></select>
+    <select id="w4"></select>
+    <button onclick="addChild()">Kind hinzufügen</button>
+</div>
+
+<button onclick="assignWorkshops()">Zuteilung berechnen</button>
+
+<h2>Ergebnis</h2>
+<table id="result">
+    <tr>
+        <th>Name</th>
+        <th>Klasse</th>
+        <th>Runde 1</th>
+        <th>Runde 2</th>
+        <th>Runde 3</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
